@@ -1,6 +1,6 @@
 Welcome to the scikit-profiling wiki!
 
-# Index of Techniques:
+# Index of Techniques
 
 1. Classification
     1. [ROC Curve](https://scikit-learn.org/stable/auto_examples/model_selection/plot_roc.html) 
